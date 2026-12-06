@@ -61,6 +61,7 @@ All solved problems organized by pattern/category.
 - [Minimum Platforms](./GeeksForGeeks/Medium/Minimum%20Platforms) - *Medium*
 
 ## Linked List
+- [Remove Duplicates from Sorted List](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20List) - *Easy*
 - [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) - *Easy*
 - [Linked List Cycle](./LeetCode/Easy/Linked%20List%20Cycle) - *Easy*
 - [Palindrome Linked List](./LeetCode/Easy/Palindrome%20Linked%20List) - *Easy*
