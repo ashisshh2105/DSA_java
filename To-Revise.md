@@ -42,3 +42,4 @@ Check these off as you review them!
 - [ ] **Backspace String Compare** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Backspace%20String%20Compare)
 - [ ] **Minimum Platforms** (GeeksForGeeks - Medium) | [View Solution](./GeeksForGeeks/Medium/Minimum%20Platforms)
 - [ ] **Reverse Linked List** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Reverse%20Linked%20List)
+- [ ] **Middle of the Linked List** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Middle%20of%20the%20Linked%20List)
