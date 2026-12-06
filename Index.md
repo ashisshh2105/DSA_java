@@ -61,6 +61,7 @@ All solved problems organized by pattern/category.
 - [Minimum Platforms](./GeeksForGeeks/Medium/Minimum%20Platforms) - *Medium*
 
 ## Linked List
+- [Delete Node in a Linked List](./LeetCode/Medium/Delete%20Node%20in%20a%20Linked%20List) - *Medium*
 - [Remove Linked List Elements](./LeetCode/Easy/Remove%20Linked%20List%20Elements) - *Easy*
 - [Middle of the Linked List](./LeetCode/Easy/Middle%20of%20the%20Linked%20List) - *Easy*
 - [Reverse Linked List](./LeetCode/Easy/Reverse%20Linked%20List) - *Easy*
