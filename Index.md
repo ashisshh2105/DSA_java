@@ -59,3 +59,6 @@ All solved problems organized by pattern/category.
 
 ## Greedy
 - [Minimum Platforms](./GeeksForGeeks/Medium/Minimum%20Platforms) - *Medium*
+
+## Linked List
+- [Reverse Linked List](./LeetCode/Easy/Reverse%20Linked%20List) - *Easy*
