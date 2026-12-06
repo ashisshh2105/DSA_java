@@ -43,3 +43,4 @@ Check these off as you review them!
 - [ ] **Minimum Platforms** (GeeksForGeeks - Medium) | [View Solution](./GeeksForGeeks/Medium/Minimum%20Platforms)
 - [ ] **Reverse Linked List** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Reverse%20Linked%20List)
 - [ ] **Middle of the Linked List** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Middle%20of%20the%20Linked%20List)
+- [ ] **Remove Nth Node From End of List** (LeetCode - Medium) | [View Solution](./LeetCode/Medium/Remove%20Nth%20Node%20From%20End%20of%20List)
