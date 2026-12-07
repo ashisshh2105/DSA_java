@@ -61,6 +61,7 @@ All solved problems organized by pattern/category.
 - [Minimum Platforms](./GeeksForGeeks/Medium/Minimum%20Platforms) - *Medium*
 
 ## Linked List
+- [Rotate List](./LeetCode/Medium/Rotate%20List) - *Medium*
 - [Swap Nodes in Pairs](./LeetCode/Medium/Swap%20Nodes%20in%20Pairs) - *Medium*
 - [Remove Nth Node From End of List](./LeetCode/Medium/Remove%20Nth%20Node%20From%20End%20of%20List) - *Medium*
 - [Intersection of Two Linked Lists](./LeetCode/Easy/Intersection%20of%20Two%20Linked%20Lists) - *Easy*
